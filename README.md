@@ -22,3 +22,4 @@ The storefront still needs a real authentication provider, a persistent
 catalog/order backend, and a payment integration before it can accept orders.
 # WeppDesign
 # WeppDesign-api
+# WeppDesign-api
