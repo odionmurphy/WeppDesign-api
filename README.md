@@ -21,3 +21,4 @@ WEB_ORIGIN=https://shop.example PORT=3000 bun run start
 The storefront still needs a real authentication provider, a persistent
 catalog/order backend, and a payment integration before it can accept orders.
 # WeppDesign
+# WeppDesign-api
